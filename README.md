@@ -19,6 +19,10 @@ Plotly - (Creating Interactive visualisations) Allows the creation of interactiv
 Before creating visualisations, I explored the dataset to understand what information it contained & how the data was structured.
 Data Exploration is an important first step because it helps us understand the available records, examine numerical information &  identify missing or distinct valuses.
 
+#### First and Last Records (head() and tail())
+Examined the first and last rows of the dataset to understand how the records were arranged and what information each row contained.
+#### 
+
 
 
 
