@@ -1,28 +1,13 @@
-## IPhone Product Analysis📱
+### IPhone Product Analysis
+Data can reveal useful information about a product when it is explored and presented in the right way.In this project, I worked with IPhone Product data to understand its structure, examine sales distribution, and explore patterns through data visualization.
 
-💡 What I Learned ✔️
-In this project analyzes iPhone product data using Pandas, Matplotlib, Seaborn, and Plotly .
+Using Python libraries, I practised data exploration, numerical analysis, & different visualisation techniques. This project helped me understand how raw product data can be examined & transformed into meaningful visual representations.
 
-To install from requirements.txt:  pip install - requirements.txt ✔️
-eg. In Visual Studio Code - pip install pandas in code_terminal.
+## Libraries Used : Py libraries were used in this project -
+PANDAS - (Data manipulation and exploration)
 
+NumPy - (Numerical computations and mathematical operations)
+Matplotlip - (Creating basic charts and graphs)
+Seaborn - (Creating statistical visualisations)
+Plotly - (Creating Interactive visualisations)
 
-1️⃣ Pandas – Data manipulation
-
-2️⃣ NumPy – For numerical computations
-
-3️⃣ Matplotlib – Basic plotting
-
-4️⃣ Seaborn – Statistical visualizations
-
-5️⃣ Plotly – Interactive visualizations
-
-
-
-✅ Data Exploration: .head(), .tail(), .describe(), Unique Values  Col Wise & checking Null values etc.
-
-✅ Visualizations :- Three (3) different graphs. 
-📊Bar Chart 📉Scatter Plot  📉Strip Plot – Product distribution by Sales.
-
-
-🚀Enjoy exploring iPhone data and unlocking insights📊✨✔️
