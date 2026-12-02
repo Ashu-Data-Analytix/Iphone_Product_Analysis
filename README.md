@@ -29,10 +29,15 @@ Used to generate a statistical summary of numerical columns.These statistics pro
 
 #### Missing Values (Null Values) Checked null values to understand whether any records contained incomplete information. Identifying missing values is important because incomplete data can affect analysis and the interpretation of results.
 
-#### Data Visualisation - After exploring the dataset, I created three different visualizations to understand the data from different perspectives.
+### Data Visualisation - After exploring the dataset, I created three different visualizations to understand the data from different perspectives.
 Each chart serves a specific purpose. Some help compare values, while others help examine relationships or understand how observations are distributed.
 
-##### Bar Chart (comparing categories) 
+##### Bar Chart (comparing categories) Compare values across different categories, Identify categories with higher or lower values, Understand differences in product sales, Recognize variations between individual categories.
+(When working with product data, comparing sales across categories or products helps us understand how values differ. A bar chart makes these comparisons easier to interpret visually.)
+
+#### Scatter Plot (understanding relationships) A scatter plot represents individual data observations using points on two numerical axes. Each point represents one observation, with its position determined by the values of two variables.(Explore relationships between two numerical variables, Identify patterns and trends within the data, Observe how individual data points are distributed, Identify clusters & unusual observation (outliers)).In product analysis, A scatter plot can help explore how two numerical variables behave in relation to each other. It provides a visual way to investigate whether changes in one variable are associated with changed in another.
+
+####Strip Plot (Understand Data Distribution)
 
 
 
