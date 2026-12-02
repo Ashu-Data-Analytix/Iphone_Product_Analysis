@@ -21,7 +21,21 @@ Data Exploration is an important first step because it helps us understand the a
 
 #### First and Last Records (head() and tail())
 Examined the first and last rows of the dataset to understand how the records were arranged and what information each row contained.
-#### 
+
+#### Descriptive Statistics (describe())
+Used to generate a statistical summary of numerical columns.These statistics provide an initial understanding of the numerical characteristics and variation within the dataset.
+
+#### Unique Values (column-wise) Examined distinct values in individual columns to understand the different entries and categories available in the dataset. this helps identify the variety of information present in each column.
+
+#### Missing Values (Null Values) Checked null values to understand whether any records contained incomplete information. Identifying missing values is important because incomplete data can affect analysis and the interpretation of results.
+
+#### Data Visualisation - After exploring the dataset, I created three different visualizations to understand the data from different perspectives.
+Each chart serves a specific purpose. Some help compare values, while others help examine relationships or understand how observations are distributed.
+
+##### Bar Chart (comparing categories) 
+
+
+
 
 
 
