@@ -3,7 +3,7 @@ Data can reveal useful information about a product when it is explored and prese
 
 Using Python libraries, I practised data exploration, numerical analysis, & different visualisation techniques. This project helped me understand how raw product data can be examined & transformed into meaningful visual representations.
 
-## Libraries Used : Py libraries were used in this project -
+## Libraries Used : Py libraries were used in this project :-
 
 🔹PANDAS - (Data manipulation and exploration) Used to work with structured data in rows & columns, making it easier to inspect, organize & analyse the dataset.
 
