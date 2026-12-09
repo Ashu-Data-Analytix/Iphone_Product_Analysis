@@ -50,7 +50,7 @@ A Strip plot displays individual data points along a numerical axis, grouped acc
 (For product sales analysis, a strip plot helps visualise how individual sales observations are distributed across different categories. It provides a closer look at the spread and concentration of the data rather than showing only summarised values.
 
 ##### Through this project, I gained practical experience in :-
-I learned that choosing the right visualisation depends on the question we want to answer. Bar charts help compare categories, scatter plots help explore relationships, and strip plots help understand the distribution of individual observation.💙
+I learned that choosing the right visualisation depends on the question we want to answer. Bar charts help compare categories, scatter plots help explore relationships, and strip plots help understand the distribution of individual observation💙
 
 
 
